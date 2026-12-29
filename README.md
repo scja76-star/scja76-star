@@ -1,16 +1,31 @@
-# Building practical AI for better decisions
+<div align="center">
 
-I build decision-support tools and evaluation systems with a focus on reliability, clear reasoning, and measurable outcomes.
+# Hey, I'm scja76-star 👋
 
-## Featured projects
+### I build AI that shows its work.
 
-- **[DilemmaEngine — Business Crisis Advisor](https://github.com/scja76-star/business-advisor)** — Deterministic-first financial triage that calculates key metrics before AI recommendations. [Try the live app](https://business-advisor-sdtxjzdyv3fjpurfxvjesr.streamlit.app/).
-- **[EconBench](https://github.com/scja76-star/ecobench)** — An evaluation harness testing whether tool-using language models respect cumulative refund, store-credit, and discount limits.
-- **[LogosGTM](https://github.com/scja76-star/india-gtm-agent)** — Models buying-committee objections and market-entry viability using behavioral economics and game-theoretic scoring.
-- **[Portfolio](https://github.com/scja76-star/swatantra-portfolio)** — My personal portfolio site.
+**Less “trust me, bro.” More “here are the numbers.”**
 
-## Focus areas
+`Applied AI` · `LLM evaluation` · `Decision tools` · `Python` · `Streamlit`
 
-`Applied AI` · `LLM evaluation` · `Decision modeling` · `Python` · `Streamlit`
+</div>
 
-I’m especially interested in combining flexible AI with deterministic safeguards—and measuring how well those systems work.
+---
+
+## Projects with a point
+
+- **[DilemmaEngine — Business Crisis Advisor](https://github.com/scja76-star/business-advisor)** — Financial triage that checks the math before AI gets a microphone. [Try the live app](https://business-advisor-sdtxjzdyv3fjpurfxvjesr.streamlit.app/).
+- **[EconBench](https://github.com/scja76-star/ecobench)** — Stress-tests whether AI agents treat refund policies as rules or optional suggestions. The README reports **$0 unauthorized loss across 300 guarded trials**.
+- **[LogosGTM](https://github.com/scja76-star/india-gtm-agent)** — Simulates buying-committee objections, because “they'll probably love it” is not a go-to-market strategy.
+- **[Portfolio](https://github.com/scja76-star/swatantra-portfolio)** — My little corner of the internet.
+
+## The operating principle
+
+> Let the model be creative. Keep the arithmetic deterministic. Test the edge cases before they test you.
+
+<details>
+<summary>What does “show its work” mean?</summary>
+
+A confident answer should survive the calculator, the skeptical user, and the test suite.
+
+</details>
