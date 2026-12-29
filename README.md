@@ -4,8 +4,6 @@
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=900&color=70A5FD&center=true&vCenter=true&width=720&lines=Building+AI+that+shows+its+work;Financial+advice%2C+minus+the+math+guessing;Teaching+agents+that+refund+limits+are+real" alt="Animated profile tagline" />
-  <br />
-  <img src="https://komarev.com/ghpvc/?username=scja76-star&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile views" />
 </div>
 
 ---
@@ -25,28 +23,21 @@
   <code>Streamlit</code> · <code>Applied AI</code> · <code>LLM evaluation</code> · <code>Decision modeling</code>
 </div>
 
-## 📊 GitHub, in its natural habitat
+## 📝 A note on my GitHub pace
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=scja76-star&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=scja76-star&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
+I usually build locally and push once a change is ready, so I don't optimize for daily commits or green squares. I'm still growing; GitHub is where I ship finished work, not a daily diary.
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=scja76-star&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=6&row=1" alt="GitHub trophies" />
-</div>
-
-## 🕹️ Contributions, but make it arcade-y
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=scja76-star&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
-</div>
+> **Startup rule:** Build fast, keep the numbers honest, and leave the human touch to humans.
 
 <div align="center">
 
 > **Operating principle:** let the model be creative; keep the arithmetic deterministic.
 
 </div>
+
+<p align="center">
+  Anyway, [open a ready-to-personalize note for someone you love](mailto:?subject=Thinking%20of%20you&body=Hey%2C%20I%20was%20thinking%20of%20you.%20One%20thing%20I%20appreciate%20about%20you%20is%20...%20Add%20a%20real%20memory%20before%20you%20send%20it.). AI can help you get started; the detail only you know is what makes it yours.
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:38BDF8&height=110&section=footer" alt="Decorative wave footer" />
