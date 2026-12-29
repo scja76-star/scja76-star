@@ -36,7 +36,7 @@ I usually build locally and push once a change is ready, so I don't optimize for
 </div>
 
 <p align="center">
-  Anyway, <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;su=Thinking%20of%20you&amp;body=Hey%2C%20I%20was%20thinking%20of%20you.%20One%20thing%20I%20appreciate%20about%20you%20is%20...%20Add%20a%20real%20memory%20before%20you%20send%20it.">open a Gmail draft for someone you love</a>. Sign in if prompted, add their address, and personalize it—the detail only you know is what makes it yours.
+  Humanity isn't doomed; sometimes AI just helps us get the words started. <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;su=Quick%20note%20from%20a%20human%20(with%20AI%20assistance)&amp;body=Hey%20%5Bname%5D%2C%0A%0AI%20wanted%20to%20say%20I%20love%20you%20and%20I%27m%20glad%20you%27re%20in%20my%20life.%0A%0ABusted%3A%20AI%20helped%20me%20draft%20this%20note.%20The%20real%20part%20is%20mine%3A%20%5Badd%20one%20specific%20memory%20or%20thing%20I%20appreciate%20about%20you%5D.%0A%0AYou%20matter%20to%20me.">click for a one-click love-note draft—AI-assisted, then lovingly busted</a>. Gmail opens a draft; add their address and your real memory, then hit send. No tracking, no auto-send—just a little nudge to make it personal.
 </p>
 
 <p align="center">
