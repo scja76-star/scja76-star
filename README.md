@@ -36,7 +36,7 @@ I usually build locally and push once a change is ready, so I don't optimize for
 </div>
 
 <p align="center">
-  Anyway, [open a ready-to-personalize note for someone you love](mailto:?subject=Thinking%20of%20you&body=Hey%2C%20I%20was%20thinking%20of%20you.%20One%20thing%20I%20appreciate%20about%20you%20is%20...%20Add%20a%20real%20memory%20before%20you%20send%20it.). AI can help you get started; the detail only you know is what makes it yours.
+  Anyway, <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;su=Thinking%20of%20you&amp;body=Hey%2C%20I%20was%20thinking%20of%20you.%20One%20thing%20I%20appreciate%20about%20you%20is%20...%20Add%20a%20real%20memory%20before%20you%20send%20it.">open a Gmail draft for someone you love</a>. Sign in if prompted, add their address, and personalize it—the detail only you know is what makes it yours.
 </p>
 
 <p align="center">
