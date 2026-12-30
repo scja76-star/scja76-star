@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=900&color=70A5FD&center=true&vCenter=true&width=720&lines=Building+AI+that+shows+its+work;Financial+advice%2C+minus+the+math+guessing;Teaching+agents+that+refund+limits+are+real" alt="Animated profile tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=900&color=70A5FD&center=true&vCenter=true&width=720&lines=Building+AI+that+shows+its%20work;Financial+advice%2C+minus+the+math+guessing;Teaching+agents+that+refund+limits+are+real" alt="Animated profile tagline" />
 </div>
 
 ---
@@ -28,6 +28,10 @@
 I usually build locally and push once a change is ready, so I don't optimize for daily commits or green squares. I'm still growing; GitHub is where I ship finished work, not a daily diary.
 
 > **Startup rule:** Build fast, keep the numbers honest, and leave the human touch to humans.
+
+## 🌍 A world of options
+
+We live in a world where options are many, and the next crisis is deciding—not discovering. In that age of abundance, choosing what matters is the real skill.
 
 <div align="center">
 
